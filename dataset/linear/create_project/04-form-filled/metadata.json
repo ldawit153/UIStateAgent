@@ -1,0 +1,15 @@
+{
+  "app": "linear",
+  "task": "create_project",
+  "state_label": "04-form-filled",
+  "url": "https://linear.app/ldtakehome/team/LDT/projects/all",
+  "notes": "Form fields populated (best-effort)",
+  "detected": {
+    "form_fields": [
+      "Name",
+      "Description"
+    ]
+  },
+  "timestamp": "2025-10-29T21:39:25.094Z",
+  "screenshot_file": "screenshot.png"
+}

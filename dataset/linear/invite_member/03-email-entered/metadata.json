@@ -1,0 +1,9 @@
+{
+  "app": "linear",
+  "task": "invite_member",
+  "state_label": "03-email-entered",
+  "notes": "Chip not detected (may still work)",
+  "url": "https://linear.app/ldtakehome/members",
+  "timestamp": "2025-10-29T21:50:01.920Z",
+  "screenshot_file": "screenshot.png"
+}

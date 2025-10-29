@@ -1,0 +1,9 @@
+{
+  "app": "linear",
+  "task": "invite_member",
+  "state_label": "04-invite-submitted-or-error",
+  "notes": "Clicked send/invite",
+  "url": "https://linear.app/ldtakehome/members",
+  "timestamp": "2025-10-29T21:50:02.258Z",
+  "screenshot_file": "screenshot.png"
+}

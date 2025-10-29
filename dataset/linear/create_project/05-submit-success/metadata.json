@@ -1,0 +1,9 @@
+{
+  "app": "linear",
+  "task": "create_project",
+  "state_label": "05-submit-success",
+  "url": "https://linear.app/ldtakehome/team/LDT/projects/all",
+  "notes": "Submitted; captured page (toast if present)",
+  "timestamp": "2025-10-29T21:39:25.904Z",
+  "screenshot_file": "screenshot.png"
+}

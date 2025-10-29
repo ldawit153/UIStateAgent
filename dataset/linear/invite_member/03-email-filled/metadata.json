@@ -1,0 +1,9 @@
+{
+  "app": "linear",
+  "task": "invite_member",
+  "state_label": "03-email-filled",
+  "notes": "Could not detect email field",
+  "url": "https://linear.app/ldtakehome/members",
+  "timestamp": "2025-10-29T21:43:01.252Z",
+  "screenshot_file": "screenshot.png"
+}

@@ -1,0 +1,9 @@
+{
+  "app": "linear",
+  "task": "create_project",
+  "state_label": "02-create-button-visible",
+  "url": "https://linear.app/ldtakehome/team/LDT/projects/all",
+  "notes": "Create/Add Project button is visible",
+  "timestamp": "2025-10-29T21:39:23.280Z",
+  "screenshot_file": "screenshot.png"
+}

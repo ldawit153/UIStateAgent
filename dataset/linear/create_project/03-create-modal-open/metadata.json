@@ -1,0 +1,12 @@
+{
+  "app": "linear",
+  "task": "create_project",
+  "state_label": "03-create-modal-open",
+  "url": "https://linear.app/ldtakehome/team/LDT/projects/all",
+  "notes": "Modal opened",
+  "detected": {
+    "modal": true
+  },
+  "timestamp": "2025-10-29T21:39:24.050Z",
+  "screenshot_file": "screenshot.png"
+}

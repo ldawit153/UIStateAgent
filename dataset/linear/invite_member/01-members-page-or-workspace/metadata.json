@@ -1,0 +1,9 @@
+{
+  "app": "linear",
+  "task": "invite_member",
+  "state_label": "01-members-page-or-workspace",
+  "notes": "Landed in workspace or Members",
+  "url": "https://linear.app/ldtakehome/members",
+  "timestamp": "2025-10-29T21:42:52.225Z",
+  "screenshot_file": "screenshot.png"
+}

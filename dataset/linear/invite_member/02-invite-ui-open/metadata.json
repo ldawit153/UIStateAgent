@@ -1,0 +1,9 @@
+{
+  "app": "linear",
+  "task": "invite_member",
+  "state_label": "02-invite-ui-open",
+  "notes": "invite modal",
+  "url": "https://linear.app/ldtakehome/members",
+  "timestamp": "2025-10-29T21:50:01.087Z",
+  "screenshot_file": "screenshot.png"
+}
